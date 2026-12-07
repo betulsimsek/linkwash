@@ -2913,6 +2913,26 @@
  },
  {
   "id": 127,
+  "priority": 3,
+  "action": {
+   "type": "allow"
+  },
+  "condition": {
+   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/",
+   "resourceTypes": [
+    "main_frame",
+    "sub_frame",
+    "script",
+    "image",
+    "xmlhttprequest",
+    "ping",
+    "media",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 128,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -2937,7 +2957,7 @@
   }
  },
  {
-  "id": 128,
+  "id": 129,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -2960,7 +2980,7 @@
   }
  },
  {
-  "id": 129,
+  "id": 130,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -2983,7 +3003,7 @@
   }
  },
  {
-  "id": 130,
+  "id": 131,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3007,7 +3027,7 @@
   }
  },
  {
-  "id": 131,
+  "id": 132,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3030,7 +3050,7 @@
   }
  },
  {
-  "id": 132,
+  "id": 133,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3053,7 +3073,7 @@
   }
  },
  {
-  "id": 133,
+  "id": 134,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3082,7 +3102,7 @@
   }
  },
  {
-  "id": 134,
+  "id": 135,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3105,7 +3125,7 @@
   }
  },
  {
-  "id": 135,
+  "id": 136,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3128,7 +3148,7 @@
   }
  },
  {
-  "id": 136,
+  "id": 137,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3152,7 +3172,7 @@
   }
  },
  {
-  "id": 137,
+  "id": 138,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3176,7 +3196,7 @@
   }
  },
  {
-  "id": 138,
+  "id": 139,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3199,7 +3219,7 @@
   }
  },
  {
-  "id": 139,
+  "id": 140,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3223,7 +3243,7 @@
   }
  },
  {
-  "id": 140,
+  "id": 141,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3246,7 +3266,7 @@
   }
  },
  {
-  "id": 141,
+  "id": 142,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3269,7 +3289,7 @@
   }
  },
  {
-  "id": 142,
+  "id": 143,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3292,7 +3312,7 @@
   }
  },
  {
-  "id": 143,
+  "id": 144,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3316,7 +3336,7 @@
   }
  },
  {
-  "id": 144,
+  "id": 145,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3339,7 +3359,7 @@
   }
  },
  {
-  "id": 145,
+  "id": 146,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3362,7 +3382,7 @@
   }
  },
  {
-  "id": 146,
+  "id": 147,
   "priority": 2,
   "action": {
    "type": "block"
@@ -3381,7 +3401,7 @@
   }
  },
  {
-  "id": 147,
+  "id": 148,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3404,7 +3424,7 @@
   }
  },
  {
-  "id": 148,
+  "id": 149,
   "priority": 2,
   "action": {
    "type": "block"
@@ -3423,7 +3443,7 @@
   }
  },
  {
-  "id": 149,
+  "id": 150,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3448,7 +3468,7 @@
   }
  },
  {
-  "id": 150,
+  "id": 151,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3471,7 +3491,7 @@
   }
  },
  {
-  "id": 151,
+  "id": 152,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3495,7 +3515,7 @@
   }
  },
  {
-  "id": 152,
+  "id": 153,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3526,7 +3546,7 @@
   }
  },
  {
-  "id": 153,
+  "id": 154,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3550,7 +3570,7 @@
   }
  },
  {
-  "id": 154,
+  "id": 155,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3573,7 +3593,7 @@
   }
  },
  {
-  "id": 155,
+  "id": 156,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3600,7 +3620,7 @@
   }
  },
  {
-  "id": 156,
+  "id": 157,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3624,7 +3644,7 @@
   }
  },
  {
-  "id": 157,
+  "id": 158,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3647,7 +3667,7 @@
   }
  },
  {
-  "id": 158,
+  "id": 159,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3702,7 +3722,7 @@
   }
  },
  {
-  "id": 159,
+  "id": 160,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3757,7 +3777,7 @@
   }
  },
  {
-  "id": 160,
+  "id": 161,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3780,7 +3800,7 @@
   }
  },
  {
-  "id": 161,
+  "id": 162,
   "priority": 3,
   "action": {
    "type": "allow"
@@ -3800,7 +3820,7 @@
   }
  },
  {
-  "id": 162,
+  "id": 163,
   "priority": 3,
   "action": {
    "type": "allow"
@@ -3820,7 +3840,7 @@
   }
  },
  {
-  "id": 163,
+  "id": 164,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3863,7 +3883,7 @@
   }
  },
  {
-  "id": 164,
+  "id": 165,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3886,7 +3906,7 @@
   }
  },
  {
-  "id": 165,
+  "id": 166,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3910,7 +3930,7 @@
   }
  },
  {
-  "id": 166,
+  "id": 167,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3936,7 +3956,7 @@
   }
  },
  {
-  "id": 167,
+  "id": 168,
   "priority": 3,
   "action": {
    "type": "allow"
@@ -3956,7 +3976,7 @@
   }
  },
  {
-  "id": 168,
+  "id": 169,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -3987,7 +4007,7 @@
   }
  },
  {
-  "id": 169,
+  "id": 170,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4016,7 +4036,7 @@
   }
  },
  {
-  "id": 170,
+  "id": 171,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4044,7 +4064,7 @@
   }
  },
  {
-  "id": 171,
+  "id": 172,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4076,7 +4096,7 @@
   }
  },
  {
-  "id": 172,
+  "id": 173,
   "priority": 3,
   "action": {
    "type": "allow"
@@ -4096,7 +4116,7 @@
   }
  },
  {
-  "id": 173,
+  "id": 174,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4134,7 +4154,7 @@
   }
  },
  {
-  "id": 174,
+  "id": 175,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4161,7 +4181,7 @@
   }
  },
  {
-  "id": 175,
+  "id": 176,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4186,7 +4206,7 @@
   }
  },
  {
-  "id": 176,
+  "id": 177,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4209,7 +4229,7 @@
   }
  },
  {
-  "id": 177,
+  "id": 178,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4234,7 +4254,7 @@
   }
  },
  {
-  "id": 178,
+  "id": 179,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4257,7 +4277,7 @@
   }
  },
  {
-  "id": 179,
+  "id": 180,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4283,7 +4303,7 @@
   }
  },
  {
-  "id": 180,
+  "id": 181,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4306,7 +4326,7 @@
   }
  },
  {
-  "id": 181,
+  "id": 182,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4330,7 +4350,7 @@
   }
  },
  {
-  "id": 182,
+  "id": 183,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4356,7 +4376,7 @@
   }
  },
  {
-  "id": 183,
+  "id": 184,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4382,7 +4402,7 @@
   }
  },
  {
-  "id": 184,
+  "id": 185,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4405,7 +4425,7 @@
   }
  },
  {
-  "id": 185,
+  "id": 186,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4432,7 +4452,7 @@
   }
  },
  {
-  "id": 186,
+  "id": 187,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4455,7 +4475,7 @@
   }
  },
  {
-  "id": 187,
+  "id": 188,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4478,7 +4498,7 @@
   }
  },
  {
-  "id": 188,
+  "id": 189,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4501,7 +4521,7 @@
   }
  },
  {
-  "id": 189,
+  "id": 190,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4524,7 +4544,7 @@
   }
  },
  {
-  "id": 190,
+  "id": 191,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4547,7 +4567,7 @@
   }
  },
  {
-  "id": 191,
+  "id": 192,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4570,7 +4590,7 @@
   }
  },
  {
-  "id": 192,
+  "id": 193,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4593,7 +4613,7 @@
   }
  },
  {
-  "id": 193,
+  "id": 194,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4616,7 +4636,7 @@
   }
  },
  {
-  "id": 194,
+  "id": 195,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4653,7 +4673,7 @@
   }
  },
  {
-  "id": 195,
+  "id": 196,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4684,7 +4704,7 @@
   }
  },
  {
-  "id": 196,
+  "id": 197,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4707,7 +4727,7 @@
   }
  },
  {
-  "id": 197,
+  "id": 198,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4732,7 +4752,7 @@
   }
  },
  {
-  "id": 198,
+  "id": 199,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4759,7 +4779,7 @@
   }
  },
  {
-  "id": 199,
+  "id": 200,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4784,7 +4804,7 @@
   }
  },
  {
-  "id": 200,
+  "id": 201,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4808,7 +4828,7 @@
   }
  },
  {
-  "id": 201,
+  "id": 202,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4833,7 +4853,7 @@
   }
  },
  {
-  "id": 202,
+  "id": 203,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4856,7 +4876,7 @@
   }
  },
  {
-  "id": 203,
+  "id": 204,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4881,7 +4901,7 @@
   }
  },
  {
-  "id": 204,
+  "id": 205,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4904,7 +4924,7 @@
   }
  },
  {
-  "id": 205,
+  "id": 206,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4927,7 +4947,7 @@
   }
  },
  {
-  "id": 206,
+  "id": 207,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -4976,7 +4996,7 @@
   }
  },
  {
-  "id": 207,
+  "id": 208,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5002,7 +5022,7 @@
   }
  },
  {
-  "id": 208,
+  "id": 209,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5026,7 +5046,7 @@
   }
  },
  {
-  "id": 209,
+  "id": 210,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5052,7 +5072,7 @@
   }
  },
  {
-  "id": 210,
+  "id": 211,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5077,7 +5097,7 @@
   }
  },
  {
-  "id": 211,
+  "id": 212,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5103,7 +5123,7 @@
   }
  },
  {
-  "id": 212,
+  "id": 213,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5131,7 +5151,7 @@
   }
  },
  {
-  "id": 213,
+  "id": 214,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5157,7 +5177,7 @@
   }
  },
  {
-  "id": 214,
+  "id": 215,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5185,7 +5205,7 @@
   }
  },
  {
-  "id": 215,
+  "id": 216,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5202,33 +5222,6 @@
   },
   "condition": {
    "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?billiger\\.de",
-   "resourceTypes": [
-    "main_frame",
-    "sub_frame"
-   ]
-  }
- },
- {
-  "id": 216,
-  "priority": 1,
-  "action": {
-   "type": "redirect",
-   "redirect": {
-    "transform": {
-     "queryTransform": {
-      "removeParams": [
-       "dop_ab_variant",
-       "dop_id",
-       "dop_req_id",
-       "dop_source_zone_name",
-       "sznclid"
-      ]
-     }
-    }
-   }
-  },
-  "condition": {
-   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?respekt\\.cz",
    "resourceTypes": [
     "main_frame",
     "sub_frame"
@@ -5255,7 +5248,7 @@
    }
   },
   "condition": {
-   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?faei\\.cz",
+   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?respekt\\.cz",
    "resourceTypes": [
     "main_frame",
     "sub_frame"
@@ -5282,7 +5275,7 @@
    }
   },
   "condition": {
-   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?iprima\\.cz",
+   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?faei\\.cz",
    "resourceTypes": [
     "main_frame",
     "sub_frame"
@@ -5309,7 +5302,7 @@
    }
   },
   "condition": {
-   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?nova\\.cz",
+   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?iprima\\.cz",
    "resourceTypes": [
     "main_frame",
     "sub_frame"
@@ -5318,6 +5311,33 @@
  },
  {
   "id": 220,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "dop_ab_variant",
+       "dop_id",
+       "dop_req_id",
+       "dop_source_zone_name",
+       "sznclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?nova\\.cz",
+   "resourceTypes": [
+    "main_frame",
+    "sub_frame"
+   ]
+  }
+ },
+ {
+  "id": 221,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5350,7 +5370,7 @@
   }
  },
  {
-  "id": 221,
+  "id": 222,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5373,7 +5393,7 @@
   }
  },
  {
-  "id": 222,
+  "id": 223,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5396,7 +5416,7 @@
   }
  },
  {
-  "id": 223,
+  "id": 224,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5422,7 +5442,7 @@
   }
  },
  {
-  "id": 224,
+  "id": 225,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5445,7 +5465,7 @@
   }
  },
  {
-  "id": 225,
+  "id": 226,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5472,7 +5492,7 @@
   }
  },
  {
-  "id": 226,
+  "id": 227,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5496,7 +5516,7 @@
   }
  },
  {
-  "id": 227,
+  "id": 228,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5521,7 +5541,7 @@
   }
  },
  {
-  "id": 228,
+  "id": 229,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5558,7 +5578,7 @@
   }
  },
  {
-  "id": 229,
+  "id": 230,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5582,7 +5602,7 @@
   }
  },
  {
-  "id": 230,
+  "id": 231,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5605,7 +5625,7 @@
   }
  },
  {
-  "id": 231,
+  "id": 232,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5628,7 +5648,7 @@
   }
  },
  {
-  "id": 232,
+  "id": 233,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5651,7 +5671,7 @@
   }
  },
  {
-  "id": 233,
+  "id": 234,
   "priority": 1,
   "action": {
    "type": "redirect",
@@ -5676,7 +5696,7 @@
   }
  },
  {
-  "id": 234,
+  "id": 235,
   "priority": 1,
   "action": {
    "type": "redirect",
