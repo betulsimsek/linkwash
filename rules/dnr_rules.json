@@ -1705,6 +1705,7 @@
       "removeParams": [
        "feature",
        "gclid",
+       "is",
        "kw",
        "pp",
        "si"

@@ -1,9 +1,9 @@
 {
-  "catalogSha256": "223918aea9bd2a78e78819c6f54f76845ee05bf74037bfcd7211a0e0e47001c8",
+  "catalogSha256": "09b335cb25adfc4e9fa27355972c6809f67a3dad11486da675a4b676d47e5565",
   "dnrRules": 235,
   "catalogProviders": 206,
   "providers": 207,
-  "literalParams": 718,
+  "literalParams": 719,
   "regexParams": 57,
   "redirections": 65,
   "blockedDomains": 10,
